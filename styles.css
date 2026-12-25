@@ -790,7 +790,63 @@ button {
 
 /* ==================== Paper-Faithful Original Tables ==================== */
 .table-card {
-  padding: 22px 24px;
+  padding: 20px 20px;
+}
+
+/* Compact full-width fit for 20-column Table 3 (no horizontal scroll on desktop/laptop) */
+#table3 {
+  width: 100%;
+  table-layout: auto;
+  font-size: 0.78rem;
+}
+
+#table3 th,
+#table3 td {
+  padding: 6px 3.5px;
+}
+
+#table3 thead tr.group-row th {
+  font-size: 0.74rem;
+  padding: 7px 3px 5px;
+  letter-spacing: -0.01em;
+}
+
+#table3 thead tr.col-row th {
+  font-size: 0.73rem;
+  padding: 6px 3px;
+}
+
+#table3 td.num {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.78rem;
+}
+
+#table3 th.col-left,
+#table3 td.col-left {
+  padding-left: 6px;
+  padding-right: 8px;
+}
+
+#table3 th.group-sep,
+#table3 td.group-sep {
+  padding-right: 6px;
+}
+
+/* Keep Table 40 crisp inside half-width card without scroll on desktop */
+#physical .paper-table {
+  font-size: 0.76rem;
+}
+
+#physical .paper-table th,
+#physical .paper-table td {
+  padding: 6px 4px;
+}
+
+#physical .paper-table td.num {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.75rem;
 }
 
 .table-head-bar {
