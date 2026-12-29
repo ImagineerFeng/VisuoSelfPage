@@ -1,25 +1,51 @@
-# VisuoSelf Project Page
+# VisuoSelf — Project Page
 
-Static project website for **VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies**, featuring an architectural blueprint hero header and all original figures (Figures 1–10 + simulation/physical evidence panels) and tables (Tables 1–4) rendered directly from the paper manuscript.
+<p align="center">
+  <a href="https://imagineerfeng.github.io/VisuoSelfPage/"><img src="https://img.shields.io/badge/Project-Page-2563EB?style=flat-square" alt="Project Page"></a>
+  <a href="https://imagineerfeng.github.io/VisuoSelfPage/assets/pdf/visuoself-paper.pdf"><img src="https://img.shields.io/badge/Paper-PDF-B31B1B?style=flat-square" alt="Paper PDF"></a>
+  <a href="https://github.com/ImagineerFeng/VisuoSelf"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square" alt="Code Repository"></a>
+  <a href="https://huggingface.co/datasets/ImagineerFeng/VisuoSelf"><img src="https://img.shields.io/badge/Hugging%20Face-Dataset-FFD21E?style=flat-square" alt="Hugging Face Dataset"></a>
+</p>
 
-## Key Features
+This repository hosts the static project website for **VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies**, featuring all paper figures, interactive simulation and physical UR5 evidence browsers, and the full 14-MLLM leaderboard.
 
-- **Floating Glass Pill Navigation + Dark Blueprint Hero**: Adaptive floating pill navbar, subtle kinetic visuomotor command-pulse bar (`CMD [ ↑ ↓ ← → ]`), and a clean 3-button action bar (**Paper**, **Code**, **Dataset**).
-- **100% Original Paper Figures & Tables (exact final numbering)**:
-  - **Main-Paper Figures 1–10**: Figure 1 (Teaser), Figure 2 (Overview), Figure 3 (Evidence panels), Figure 4 (Cue ladder accuracy), Figure 5 (Simulation image-change distributions), Figure 6 (Difficulty radar), Figure 7 (Choice vs. Judgment), Figure 8 (PTC outcomes), Figure 9 (Physical UR5 recordings & recalls), Figure 10 (External capability gap);
-  - **Main-Paper Tables 1–3**: Table 1 (Benchmark Comparison), Table 2 (Database Validation), Table 3 (Full 19-column Simulation Leaderboard, sortable & filterable);
-  - **Appendix Supplements**: Appendix Figure 11 (6 scene–format simulation inputs), Appendix Figure 18 (6 physical UR5 self/non-self panels), and Table 40 (Appendix J, Physical UR5 results).
+<p align="center">
+  <a href="https://imagineerfeng.github.io/VisuoSelfPage/">
+    <img src="assets/images/fig1-teaser.webp" width="72%" alt="VisuoSelf teaser: relative selection does not guarantee independent self-attribution">
+  </a>
+</p>
+
+## Resources
+
+- **Project Page:** https://imagineerfeng.github.io/VisuoSelfPage/
+- **Code & Offline Reproduction:** https://github.com/ImagineerFeng/VisuoSelf
+- **Frozen Datasets & Saved Responses:** https://huggingface.co/datasets/ImagineerFeng/VisuoSelf
+- **Paper PDF:** [`assets/pdf/visuoself-paper.pdf`](assets/pdf/visuoself-paper.pdf)
+
+For installation, offline table reproduction, VLM evaluation, and dataset validation instructions, please refer to the main code repository at [`ImagineerFeng/VisuoSelf`](https://github.com/ImagineerFeng/VisuoSelf).
 
 ## Local Preview
 
-```bash
-cd website
+```shell
+git clone https://github.com/ImagineerFeng/VisuoSelfPage.git
+cd VisuoSelfPage
 python3 -m http.server 8000
 # Open http://localhost:8000
 ```
 
-## Updating after arXiv Publication
+## Citation
 
-Once the arXiv identifier is assigned (e.g., `2612.xxxxx`):
-1. Update the Paper links in `index.html` (`assets/pdf/visuoself-paper.pdf` → `https://arxiv.org/abs/2612.xxxxx`) if desired.
-2. Add `eprint = {2612.xxxxx}` and `archivePrefix = {arXiv}` to `assets/visuoself.bib` and `#bibtex-block` in `index.html`.
+If you find VisuoSelf useful in your research, please cite:
+
+```bibtex
+@misc{feng2026visuoself,
+  title   = {VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies},
+  author  = {Feng, Yunfei and Li, Chunyi and Guo, Shengyu and Qing, Rui and Zhang, Jianbo and Zhang, Zicheng and Liu, Xiaohong},
+  year    = {2026},
+  note    = {Preprint}
+}
+```
+
+## Notices
+
+See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for bundled font and asset attributions.
